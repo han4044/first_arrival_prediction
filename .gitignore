@@ -1,3 +1,4 @@
 # Ignore all csv files and zip files
 *.csv
 *.zip
+*.DS_Store
